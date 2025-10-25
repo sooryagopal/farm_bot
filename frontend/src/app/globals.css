@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-700;
+  }
+  body {
+    @apply bg-black-bg;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-gold text-black-bg px-6 py-3 rounded-lg font-semibold hover:bg-gold-light transition-all duration-300 shadow-gold hover:shadow-gold-glow;
+  }
+
+  .card-gold {
+    @apply bg-gray-900 border border-gold rounded-lg p-6 shadow-gold hover:shadow-gold-glow transition-all duration-300;
+  }
+
+  .input-gold {
+    @apply bg-gray-800 border border-gold rounded-lg px-4 py-3 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent;
+  }
+
+  .glow-text {
+    @apply text-gold drop-shadow-[0_0_10px_rgba(212,175,55,0.5)];
+  }
+}
